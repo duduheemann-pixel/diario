@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#4CAF50">
+
+  <meta charset="UTF-8">
+  <title>Diário Pessoal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Meu Diário</h1>
+  <p id="data"></p>
+
+  <textarea id="texto" placeholder="O que você fez hoje?"></textarea>
+
+  <button onclick="salvar()">Salvar</button>
+
+<button onclick="mostrarHistorico()">Histórico</button>
+
+<div id="historico"></div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
